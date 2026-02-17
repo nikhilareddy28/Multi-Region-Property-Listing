@@ -1,0 +1,8 @@
+node_modules/
+backend-us/node_modules/
+backend-eu/node_modules/
+tests/node_modules/
+
+.env
+.env.local
+.DS_Store
